@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.test-db-*/
+artifacts/
+contracts/out/
+contracts/cache/
+.env*
+!.env.example

@@ -1,0 +1,9 @@
+{
+  "name": "bulktogether",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/compile.mjs", "test": "node --test test/bulk.test.mjs", "demo": "node scripts/demo.mjs" },
+  "dependencies": { "@openzeppelin/contracts": "5.4.0" },
+  "devDependencies": { "solc": "0.8.28", "ethers": "6.15.0", "ganache": "7.9.2" }
+}
