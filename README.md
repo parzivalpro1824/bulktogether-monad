@@ -2,6 +2,8 @@
 
 **Try the public presentation demo:** https://parzivalpro1824.github.io/bulktogether-monad/
 
+**Watch the 20-second demo video:** https://parzivalpro1824.github.io/bulktogether-monad/BulkTogether-20s-launch-demo.mp4
+
 The public site's interactive demo uses simulated coins. Monad Testnet payments require MetaMask, free test MON, and a deployed contract.
 
 People join a fixed-price group purchase. If every slot fills before the deadline, the fixed supplier can withdraw the funds. If the deadline arrives before the target fills, each buyer can claim their own contribution back.
